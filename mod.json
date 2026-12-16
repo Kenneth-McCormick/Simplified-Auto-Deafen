@@ -3,10 +3,10 @@
 	"gd": {
 		"win": "2.2091"
 	},
-	"id": "yourname.autodeafen",
+	"id": "kenneths.autodeafen",
 	"name": "Auto Deafen",
 	"version": "v1.0.0",
-	"developer": "YourName",
+	"developer": "Kenneth-McCormick",
 	"description": "Automatically presses your Discord deafen shortcut once you pass a chosen percentage in a level.",
 	"settings": {
 		"enabled": {
